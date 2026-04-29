@@ -1,0 +1,14 @@
+# Secrets — never commit these
+.env
+
+# Generated output files
+output/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+company_name,domain,role_type,contact_email,notes
+Google,ML infrastructure and large-scale AI research,ml_ai,recruiting@google.com,Work on TensorFlow and distributed ML at massive scale — CUDA and deep learning background relevant
+NVIDIA,GPU computing and deep learning frameworks,ml_ai,universityrecruiting@nvidia.com,CUDA project is a direct match for their GPU software and AI research teams
+Microsoft,Cloud AI and developer tools on Azure,swe,recruiting@microsoft.com,Strong focus on agentic AI and Copilot — full-stack and ML background relevant
+Amazon,Large-scale data systems and applied ML,ml_ai,university-recruiting@amazon.com,Huge data infrastructure and ML teams across Alexa, AWS, and ads
+Meta,AI research and computer vision at scale,ml_ai,recruiting@meta.com,Computer vision and deep learning work aligns with PyTorch and FAIR teams
+Adobe,Computer vision and generative AI for creative tools,ml_ai,university@adobe.com,CV and brand recognition research aligns with their Firefly AI team
+Salesforce,Enterprise AI and data analytics platforms,data,university@salesforce.com,Data engineering and analytics background fits their Einstein AI and Tableau teams
+Cisco,Network analytics and real-time data pipelines,data,universityrelations@cisco.com,Big data and streaming pipeline experience is a strong match
+Oracle,Cloud data infrastructure and backend systems,data,recruiting@oracle.com,Data engineering and SQL background fits their cloud infra teams
+SAP,Enterprise data systems and analytics,data,careers@sap.com,Data engineering and business analytics background relevant to their India labs
+VMware,Cloud infrastructure and platform engineering,swe,recruiting@vmware.com,Systems and backend engineering background fits their cloud platform teams
+PayPal,Payments data engineering and fraud detection ML,data,university@paypal.com,Large-scale transaction data and ML for fraud detection
+Snowflake,Cloud data warehousing and data engineering,data,university@snowflake.com,Kafka-Spark-HDFS pipeline experience is directly relevant
+Databricks,Unified data analytics and ML engineering,data,university@databricks.com,Spark and big data pipeline work is a perfect match for their lakehouse platform
+Palantir,Data infrastructure and applied ML for real-world problems,ml_ai,recruiting@palantir.com,Strong ML and data engineering background fits their forward deployed engineering roles
+Hugging Face,Open-source ML models and NLP research,ml_ai,careers@huggingface.co,Deep learning and model implementation experience relevant to their open ML ecosystem
+Flipkart,Large-scale ML and data infrastructure,ml_ai,university@flipkart.com,Walmart-backed company with serious ML infra and recommendation systems
+Meesho,ML recommendation systems and e-commerce AI,ml_ai,talent@meesho.com,ML at scale for 100M+ users — deep learning background relevant
+Swiggy,Real-time logistics ML and data pipelines,ml_ai,careers@swiggy.in,Real-time streaming and ML for food delivery optimization
+Zomato,Food-tech data systems and applied ML,data,careers@zomato.com,Data pipelines and ML for hyperlocal logistics at scale
+Razorpay,Fintech backend and real-time data engineering,data,careers@razorpay.com,One of India's best engineering cultures — data and backend roles are strong
+CRED,Fintech data engineering and backend systems,data,careers@cred.club,High-quality engineering team with interesting data and ML problems
+PhonePe,Payments data engineering and fraud detection ML,data,careers@phonepe.com,Massive transaction data — great fit for data engineering and ML background
+Groww,Fintech data systems and backend engineering,data,careers@groww.in,Fast-scaling fintech with interesting data pipeline and ML challenges
+Dream11,Sports analytics and real-time ML systems,ml_ai,careers@dream11.com,Real-time ML for fantasy sports — interesting applied ML at massive scale
+Paytm,Payments data and fraud detection systems,data,careers@paytm.com,Large-scale payments data and ML for fraud detection
+Fractal Analytics,AI and data science consulting,ml_ai,careers@fractal.ai,Applied ML and data science — SER-Net and CV projects are directly relevant
+Mu Sigma,Data science and analytics at scale,data,careers@musigma.com,Large analytics firm — data engineering and ML background fits well
+Tiger Analytics,Data science and ML consulting,ml_ai,careers@tigeranalytics.com,Applied ML consulting — deep learning and CV projects relevant
+LatentView Analytics,Data analytics and business intelligence,data,careers@latentview.com,Data analytics and Tableau experience from ScatterPie internship is a strong match
+Tredence,AI and data engineering consulting,data,careers@tredence.com,Data pipeline and ML engineering background fits their service model
+Quantiphi,Applied AI and ML engineering,ml_ai,careers@quantiphi.com,Deep learning and CV work aligns with their AI solutions practice
+SigTuple,AI for medical imaging and computer vision,ml_ai,careers@sigtuple.com,Computer vision and image analysis background directly relevant to their medical AI work
+Mad Street Den,Computer vision and retail AI,ml_ai,careers@madstreetden.com,CV and brand recognition research aligns with their visual AI platform Den.ai
+Uniphore,Speech AI and conversational intelligence,ml_ai,careers@uniphore.com,Speech Emotion Recognition project is a very direct match for their voice AI work
+Postman,API developer tools and platform engineering,swe,careers@postman.com,Strong SWE internship program — full-stack and backend experience relevant
+Freshworks,SaaS product engineering and data analytics,swe,careers@freshworks.com,Full-stack and data background fits their product engineering teams
+Zoho,Enterprise SaaS and full-stack engineering,swe,careers@zohocorp.com,Large Indian product company with structured internship programs
+BrowserStack,Testing infrastructure and developer tools,swe,careers@browserstack.com,Strong engineering culture — backend and full-stack background fits
+Chargebee,Subscription billing infrastructure and SaaS,swe,careers@chargebee.com,Product-focused SaaS company with strong backend engineering
+Hasura,GraphQL and data access infrastructure,swe,careers@hasura.io,Open-source developer tools startup — strong engineering culture
+TCS,IT services and data engineering,data,careers@tcs.com,Large IT firm with dedicated AI and data engineering practice
+Infosys,AI services and data systems,data,careers@infosys.com,Strong AI research unit — data engineering and ML background relevant
+Wipro,Data and AI services,data,careers@wipro.com,Applied AI and data engineering practice relevant to background
+Accenture,AI consulting and data engineering,data,india.careers@accenture.com,Large AI practice in India — data and ML engineering roles available
+Capgemini,Data engineering and AI services,data,careers.in@capgemini.com,Strong data engineering practice in Indian delivery centers
+Cognizant,AI and data systems consulting,data,careers@cognizant.com,Data engineering and ML background fits their AI practice
+Intel,Parallel computing and hardware-software co-design,swe,jobs@intel.com,Parallel computing and CUDA background directly relevant to their software teams
+IBM,AI systems and enterprise data pipelines,ml_ai,careers@ibm.com,IBM Research India has strong ML and data engineering teams
